@@ -20,7 +20,7 @@ _api_key = os.environ.get("GROQ_API_KEY", "")
 _groq_client = Groq(api_key=_api_key) if Groq and _api_key else None
 GROQ_AVAILABLE = _groq_client is not None
 
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 SYSTEM_PROMPT = """You are a database query intent extractor and schema linker.
 Given a user question and a database schema, extract the query intent and link it to the exact tables and columns in the schema.
