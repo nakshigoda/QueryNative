@@ -63,3 +63,7 @@ ehthumbs.db
 
 # Agent & scratch artifacts
 .agents/
+
+# Local datasets & presentations
+databases/
+*.pptx
